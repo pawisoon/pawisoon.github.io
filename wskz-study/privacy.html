@@ -125,7 +125,9 @@
         <p>The App talks only to the platform you already use, the same way its website does:</p>
         <ul>
             <li><strong>Sign-in:</strong> you log in on the platform's own login page, shown inside the App.
-                Your password goes directly to studia-online.pl. The App does not read or store it.</li>
+                Your login goes directly to studia-online.pl. After you sign in, the App asks whether to remember
+                your login. Only if you agree, it keeps your login and password in the iOS Keychain on this device,
+                and uses them only to sign you in to studia-online.pl again when the platform ends your session.</li>
             <li><strong>Course content:</strong> semesters, subjects, lessons, PDFs and lecture videos are downloaded
                 from studia-online.pl and its video host (ultracloud.pl).</li>
             <li><strong>Study progress:</strong> while a lesson is open and on screen, the App reports study time
@@ -139,6 +141,9 @@
         <h2>Data Stored on Your Device</h2>
         <ul>
             <li>Your platform session cookie, kept in the iOS Keychain so you stay signed in. Signing out deletes it.</li>
+            <li>Your saved login and password, only if you chose to remember them. They stay in the iOS Keychain on this
+                device, are never synced or sent anywhere except studia-online.pl, and are deleted when you sign out
+                or choose "Zapomnij zapisane logowanie".</li>
             <li>Cached lesson PDFs and any lectures you download for offline use, stored in the App's own folder
                 and excluded from iCloud backup.</li>
             <li>Small settings, such as the last page you read in each PDF and the "video over Wi‑Fi only" option.</li>
@@ -183,12 +188,14 @@
             </p>
             <p>
                 Aplikacja łączy się wyłącznie z studia-online.pl (i serwerem wideo ultracloud.pl), tak jak strona:
-                logujesz się na stronie logowania platformy (aplikacja nie odczytuje ani nie zapisuje hasła),
+                logujesz się na stronie logowania platformy (login i hasło aplikacja zapamiętuje tylko za Twoją zgodą,
+                w pęku kluczy na tym urządzeniu, aby zalogować Cię ponownie, gdy platforma zakończy sesję),
                 pobiera materiały, zgłasza czas nauki, gdy lekcja jest otwarta, i zapisuje notatki na Twoim koncie.
                 Te dane przetwarza operator platformy zgodnie ze swoją polityką prywatności.
             </p>
             <p>
-                Na urządzeniu przechowywane są: plik cookie sesji (w pęku kluczy iOS, usuwany po wylogowaniu),
+                Na urządzeniu przechowywane są: plik cookie sesji (w pęku kluczy iOS, usuwany po wylogowaniu), zapamiętane logowanie, jeśli się na nie zgodzisz
+                (usuwane po wylogowaniu),
                 pliki PDF i pobrane wykłady (wyłączone z kopii iCloud) oraz drobne ustawienia. Usunięcie aplikacji
                 usuwa wszystkie te dane.
             </p>
